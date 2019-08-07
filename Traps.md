@@ -40,8 +40,7 @@ Discussion: how can this be improved? eg not requiring a tire.
 
 **How to DIY**
 
-? (contributions welcome)
-
+https://github.com/mariusa/mosquito-eradication/issues/2
 
 
 # Bait trap: BG-Mosquitaire
